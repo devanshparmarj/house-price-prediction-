@@ -20,3 +20,4 @@ house-prices-advanced-regression-techniques/
 # Operating system files
 .DS_Store
 Thumbs.db
+train.csv
