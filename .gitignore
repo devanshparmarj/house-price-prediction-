@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# VS Code settings
+.vscode/
+
+# Original dataset (not needed for API deployment)
+house-prices-advanced-regression-techniques/
+
+# Unrelated Excel files
+*.xlsx
+
+# Operating system files
+.DS_Store
+Thumbs.db
