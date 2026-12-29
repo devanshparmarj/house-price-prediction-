@@ -112,3 +112,11 @@ streamlit run frontend/app.py
 
 **Devansh Parmar**, B.Tech Computer Science and Engineering
 GitHub: [@devanshparmarj](https://github.com/devanshparmarj)
+
+## 🐳 Run with Docker
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:8501.
